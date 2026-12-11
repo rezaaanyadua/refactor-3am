@@ -1,0 +1,1 @@
+refactor: replaced auth with one function named trustMe(), deleted the old code to save space, and the login page still loads, so we're calling it a win.
